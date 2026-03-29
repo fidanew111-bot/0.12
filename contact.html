@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Neem contact op met BRICKY voor support, groothandel, creator-samenwerkingen en collector-vragen.">
+  <title>BRICKY | Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Ga naar inhoud</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="BRICKY home"><span class="brand-mark">B</span><span class="brand-text">BRICKY <small>Bouwfiguren voor fandoms</small></span></a>
+      <nav class="nav-links" aria-label="Hoofdnavigatie">
+        <a href="index.html">Home</a>
+        <a href="products.html">Figuren</a>
+        <a href="about.html">Over ons</a>
+        <a href="faq.html">FAQ</a>
+        <a class="active" href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-cta"><a class="btn btn-secondary" href="faq.html">Veelgestelde vragen</a><a class="btn btn-primary" href="#contactForm">Stuur een bericht</a></div>
+      <button class="hamburger" type="button" aria-label="Menu openen" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+    </div>
+    <div id="mobileMenu" class="mobile-menu container" role="dialog" aria-label="Mobiele navigatie">
+      <a href="index.html">Home</a><a href="products.html">Figuren</a><a href="about.html">Over ons</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+      <a class="btn btn-primary" href="#contactForm">Stuur een bericht</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero section">
+      <div class="container contact-grid">
+        <div class="page-hero-copy reveal">
+          <span class="eyebrow">Contact BRICKY</span>
+          <h1>Laten we praten over orders, drops en collabs.</h1>
+          <p>Of je nu een collector bent, retailer, content creator of gewoon een nieuwsgierige fan — hier kun je ons bereiken op een manier die bij jou past.</p>
+          <ul class="list-checks">
+            <li>Snelle route voor support, groothandel en media-vragen</li>
+            <li>Reactie doorgaans binnen 1 werkdag</li>
+            <li>Open voor samenwerkingen met creators en retailers</li>
+          </ul>
+        </div>
+        <div class="contact-map hero-card reveal">
+          <img src="https://picsum.photos/seed/brickycontact/1000/760" alt="BRICKY creatief kantoor met neon verlichting en figuren">
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <div class="form-card reveal">
+          <span class="eyebrow">Stuur een bericht</span>
+          <h2>Vertel ons wat je nodig hebt</h2>
+          <p>Gebruik dit formulier voor order-support, samenwerking, media-verzoeken of groothandel-vragen.</p>
+          <form id="contactForm" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="name">Jouw naam</label>
+                <input id="name" name="name" type="text" placeholder="Daan de Vries" aria-invalid="false">
+                <span class="field-error" data-error="name"></span>
+              </div>
+              <div class="field">
+                <label for="email">E-mailadres</label>
+                <input id="email" name="email" type="email" placeholder="daan@voorbeeld.nl" aria-invalid="false">
+                <span class="field-error" data-error="email"></span>
+              </div>
+              <div class="field full">
+                <label for="topic">Onderwerp</label>
+                <input id="topic" name="topic" type="text" placeholder="Groothandel-samenwerking voor een collector store" aria-invalid="false">
+                <span class="field-error" data-error="topic"></span>
+              </div>
+              <div class="field full">
+                <label for="message">Bericht</label>
+                <textarea id="message" name="message" rows="6" placeholder="Hoi BRICKY, ik zou graag een limited drop willen bespreken..." aria-invalid="false"></textarea>
+                <span class="field-error" data-error="message"></span>
+              </div>
+            </div>
+            <button class="btn btn-primary" type="submit">Verstuur bericht</button>
+            <div class="form-message" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <div class="mini-grid">
+          <article class="contact-card reveal">
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16v12H4z"></path><path d="m4 7 8 6 8-6"></path></svg></div>
+            <h3>E-mail</h3>
+            <p>hallo@brickyworld.com</p>
+            <p>Best voor support, samenwerkingen en pers-verzoeken.</p>
+          </article>
+          <article class="contact-card reveal">
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a14 14 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2Z"></path></svg></div>
+            <h3>Telefoon</h3>
+            <p>+31 020 202 0202</p>
+            <p>Bereikbaar maandag tot vrijdag van 09:00 tot 18:00.</p>
+          </article>
+          <article class="contact-card reveal">
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-4.8 7-11a7 7 0 1 0-14 0c0 6.2 7 11 7 11Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></div>
+            <h3>Studio</h3>
+            <p>Neon District 12<br>Amsterdam, Nederland</p>
+            <p>Bezoek op afspraak voor partners en media.</p>
+          </article>
+          <article class="contact-card reveal">
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 7V3"></path><path d="M16 7V3"></path><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18"></path></svg></div>
+            <h3>Reactietijd</h3>
+            <p>Doorgaans binnen 1 werkdag</p>
+            <p>Sneller voor urgente order-kwesties en launch-logistiek.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <section class="footer-panel footer-copy"><a class="brand" href="index.html"><span class="brand-mark">B</span><span class="brand-text">BRICKY <small>Neon fandom builds</small></span></a><p>Neem contact op met BRICKY voor support, groothandel, creator-campagnes of algemene collector-vragen. Snel, duidelijk en friendly.</p><div class="social-links"><a class="social-link" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.4" cy="6.6" r="1"></circle></svg></a><a class="social-link" href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 4v8.5a3.5 3.5 0 1 1-3.5-3.5"></path><path d="M14 4c1 2.4 2.5 3.8 5 4"></path></svg></a><a class="social-link" href="#" aria-label="X / Twitter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4 20 20"></path><path d="M20 4 4 20"></path></svg></a></div></section>
+      <section class="footer-panel"><h3>Verkennen</h3><div class="footer-links"><a href="products.html">Alle figuren</a><a href="about.html">Ons verhaal</a><a href="faq.html">Veelgestelde vragen</a><a href="contact.html">Contact</a></div></section>
+      <section class="footer-panel"><h3>Support</h3><div class="footer-links"><a href="faq.html">Verzending & retour</a><a href="faq.html">Bouw-hulp</a><a href="contact.html">Pers</a><a href="contact.html">Groothandel</a></div></section>
+      <section class="footer-panel"><h3>Contact</h3><div class="footer-links"><a href="mailto:hallo@brickyworld.com">hallo@brickyworld.com</a><a href="tel:+310202020202">+31 020 202 0202</a><a href="#">Neon District 12, Amsterdam</a><a href="#">Ma–Vr / 09:00–18:00</a></div></section>
+    </div>
+    <div class="container footer-bottom"><span>© <span data-year></span> BRICKY. Alle rechten voorbehouden.</span><span>Gebouwd voor plezier, fandoms en shelf glow.</span></div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Terug naar boven">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
